@@ -86,7 +86,7 @@ const en = {
           "Developed workflow features that automate internal request and approval flows, using Intra-mart, Java and jQuery.",
           "Designed the PostgreSQL database and implemented SQL, automated unit tests with JUnit, and handled bugs found in integration testing.",
           "Implemented data viewing by head-office and branch permissions, register / update / delete / approve functions, and report output (PDF, HTML, AWS S3 integration).",
-          "Cut the load time of a screen showing 1 million records from 1–3 minutes to 0.3–1 second with SQL improvements and server-side paging.",
+          "Cut the load time of a screen showing 1 million records from 1–3 minutes to 0.3–1 second with advanced SQL, while keeping security intact.",
         ],
         tech: "Java, Intra-mart, jQuery, PostgreSQL, JUnit, SVN, Redmine",
       },
