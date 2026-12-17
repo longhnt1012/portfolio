@@ -124,7 +124,7 @@ const en = {
     items: [
       {
         big: ["1–3 min", "→", "0.3–1 s"],
-        text: "Load time of a screen showing 1 million records (SQL improvements and server-side paging).",
+        text: "Load time of a screen showing 1 million records (advanced SQL improved performance while keeping security intact).",
         bars: { before: "Before: 1–3 min", after: "After: 0.3–1 s", note: "*Bar lengths show the approximate time ratio" },
       },
       { big: ["Millions", "of users"], text: "Scale of the system for regional banks in Japan.", dots: true },
