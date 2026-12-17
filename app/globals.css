@@ -1,0 +1,251 @@
+:root{
+  /* Bảng màu: chàm (藍色) + đỏ son, nền kem */
+  --ink:#14213d;
+  --deep:#1b2a4e;
+  --teal:#2e4d82;
+  --mint:#dde4f0;
+  --paper:#f6f1e7;
+  --paper2:#ece4d3;
+  --orange:#d7263d;
+  --orange-d:#a8162b;
+  --sun:#f0d9a8;
+  --font:"Hiragino Sans","Yu Gothic","Meiryo","Noto Sans JP",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:16px;line-height:1.8;color:var(--ink);background:var(--paper);overflow-x:hidden;overflow-wrap:anywhere;word-break:normal;line-break:strict}
+img{max-width:100%;display:block}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4,p,dl,dd,dt,figure{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+section{position:relative;padding:72px 0}
+
+/* ---------- HERO (① 自己紹介) ---------- */
+.hero{position:relative;background:var(--deep);color:#fff;padding:36px 0 72px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;left:-20%;right:-20%;bottom:-1px;height:46%;
+  background:var(--teal);clip-path:polygon(0 60%,18% 30%,32% 52%,52% 8%,70% 46%,84% 24%,100% 55%,100% 100%,0 100%);opacity:.55}
+.hero::after{content:"";position:absolute;z-index:-1;left:-20%;right:-20%;bottom:-1px;height:26%;
+  background:var(--ink);clip-path:polygon(0 70%,22% 38%,40% 66%,60% 30%,80% 62%,100% 36%,100% 100%,0 100%);opacity:.7}
+.sun{position:absolute;z-index:-1;width:150px;height:150px;border-radius:50%;background:var(--orange);right:-30px;top:24px;opacity:.95}
+.hero .wrap{display:grid;gap:28px}
+.photo{position:relative;width:78%;max-width:340px;margin-left:auto;transform:rotate(3deg)}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;background:var(--orange);border-radius:6px 70px 6px 6px;z-index:0}
+.photo img{position:relative;z-index:1;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:6px 70px 6px 6px;border:4px solid var(--paper);background:var(--teal)}
+.role{display:inline-block;background:var(--sun);color:var(--ink);font-weight:800;padding:4px 14px;transform:rotate(-2deg);margin-bottom:14px;font-size:1rem}
+.name{font-size:clamp(2.1rem,10.4vw,4rem);line-height:1.15;font-weight:900;letter-spacing:-.02em}
+.name span{display:block}
+.name span:nth-child(2){color:var(--sun);padding-left:.4em}
+.name span:nth-child(3){padding-left:.15em}
+.lead{margin-top:22px;font-size:1.0625rem;max-width:34em}
+.now{margin-top:16px;padding:12px 16px;border-left:6px solid var(--orange);background:rgba(255,255,255,.1);max-width:34em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:24px;padding:10px 26px;background:var(--orange);color:#fff;font-weight:800;text-decoration:none;border-radius:999px;box-shadow:5px 5px 0 var(--sun);transition:transform .2s,box-shadow .2s}
+.btn:hover,.btn:focus-visible{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--sun)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ---------- SECTION HEADS ---------- */
+.sec-title{font-size:clamp(2rem,8.4vw,4.2rem);font-weight:900;line-height:1.15;letter-spacing:-.01em;display:flex;align-items:center;gap:14px}
+.sec-title::after{content:"";flex:1;height:6px;background:var(--orange);transform:skewX(-30deg);min-width:20px}
+.no{display:block;font-size:1rem;font-weight:800;color:var(--orange-d);letter-spacing:.08em;margin-bottom:6px}
+
+/* ---------- ② SKILLS / EXPERIENCE / LANGUAGE ---------- */
+.skills{background:var(--ink);color:#fff;overflow:hidden}
+.skills .sec-title::after{background:var(--sun)}
+.skills .no{color:var(--sun)}
+.sub-title{margin-top:44px;font-size:1.5rem;font-weight:900;line-height:1.3;display:inline-block;border-bottom:5px solid var(--sun)}
+.skill-grid{display:grid;gap:22px;margin-top:24px}
+.skill-grid dl{background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.25);padding:18px 18px 20px;transition:transform .25s,border-color .25s}
+.skill-grid dl:hover{transform:translateY(-4px) rotate(-.5deg);border-color:var(--sun)}
+.skill-grid dt{font-weight:900;color:var(--sun);font-size:1.0625rem}
+.skill-grid dd{margin-top:8px}
+.bullets li{position:relative;padding-left:1.4em;margin-top:10px}
+.bullets li::before{content:"";position:absolute;left:0;top:.7em;width:.7em;height:.7em;background:var(--orange);transform:rotate(45deg)}
+.two{display:grid;gap:0}
+.strength{margin-top:44px;background:var(--sun);color:var(--ink);padding:24px 20px;transform:rotate(-.8deg);border-radius:4px}
+.strength h3{font-size:1.5rem;font-weight:900;line-height:1.3}
+.strength li{margin-top:12px;padding-left:1.4em;position:relative;font-weight:600}
+.strength li::before{content:"";position:absolute;left:0;top:.65em;width:.7em;height:.7em;background:var(--teal);border-radius:50%}
+.lang-list{display:grid;gap:22px;margin-top:24px}
+.lang-item{padding:22px 20px;border:3px solid var(--sun);background:rgba(255,255,255,.06);border-radius:60px 6px 6px 6px}
+.lang-item:nth-child(2){border-radius:6px 6px 60px 6px}
+.lang-item h4{font-size:1.4rem;font-weight:900;line-height:1.2;color:var(--sun)}
+.lang-item p{margin-top:8px}
+
+/* ---------- ③ ④ TIMELINE ---------- */
+.edu{background:var(--paper)}
+.work{background:var(--paper2)}
+.tl{margin-top:36px;position:relative;padding-left:26px;border-left:6px solid transparent}
+.tl::before{content:"";position:absolute;left:-6px;top:0;bottom:0;width:6px;background:var(--orange);transform-origin:top}
+.tl>li{position:relative;padding-bottom:34px}
+.tl>li:last-child{padding-bottom:0}
+.tl>li::before{content:"";position:absolute;left:-41px;top:.55em;width:20px;height:20px;background:var(--sun);border:4px solid var(--ink);border-radius:50%}
+.when{display:inline-block;background:var(--ink);color:#fff;padding:2px 12px;font-weight:800;font-size:1rem}
+.tl h3{margin-top:10px;font-size:clamp(1.3rem,5.4vw,1.8rem);line-height:1.35;font-weight:900}
+.tl .org{margin-top:2px;font-weight:700;color:var(--deep)}
+.tl .bullets{margin-top:6px}
+
+/* ---------- ⑤ PROJECTS ---------- */
+.projects{background:var(--mint)}
+.proj-list{display:grid;gap:48px;margin-top:44px}
+.card{position:relative;background:#fff;border:3px solid var(--ink);border-radius:6px;padding:56px 20px 24px;box-shadow:8px 8px 0 var(--ink);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 var(--orange)}
+.num{position:absolute;top:-30px;left:14px;font-size:4.6rem;line-height:1;font-weight:900;color:var(--orange);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--ink)}
+.card h3{font-size:clamp(1.3rem,5.4vw,1.8rem);line-height:1.35;font-weight:900}
+.sub{margin-top:8px;font-weight:700;color:var(--deep)}
+.meta{display:inline-block;margin-top:12px;background:var(--ink);color:#fff;padding:2px 12px;font-weight:700;font-size:1rem}
+.team{margin-top:14px;display:grid;gap:6px}
+.team div{display:flex;flex-wrap:wrap;gap:2px 12px}
+.team dt{flex:none;min-width:3.2em;font-weight:900;color:var(--orange-d)}
+.team dd{flex:1 1 14em;font-weight:600}
+.card li{position:relative;padding-left:1.4em;margin-top:8px}
+.card li::before{content:"";position:absolute;left:0;top:.7em;width:.7em;height:.7em;background:var(--orange);transform:rotate(45deg)}
+.card .body{margin-top:14px}
+.tech{margin-top:18px;padding:12px 14px;background:var(--paper);border-left:6px solid var(--teal);font-weight:600;font-size:1rem;line-height:1.7}
+.tech b{display:block;color:var(--orange-d)}
+
+/* ---------- ⑥ STATS (cuối trang) ---------- */
+.stats{background:var(--paper)}
+.stat-list{display:grid;gap:24px;margin-top:36px}
+.stat{position:relative;padding:26px 22px 24px;background:var(--ink);color:#fff;border-radius:4px;transition:transform .25s}
+.stat:nth-child(1){background:var(--orange);color:#fff;transform:rotate(-1.2deg)}
+.stat:nth-child(2){background:var(--teal);transform:rotate(1deg);margin-left:8%}
+.stat:nth-child(3){background:var(--sun);color:var(--ink);transform:rotate(-.6deg);margin-right:6%}
+.stat:hover{transform:rotate(0) translateY(-4px)}
+.stat .big{font-size:clamp(2rem,9.5vw,3.4rem);font-weight:900;line-height:1.15;letter-spacing:-.02em}
+.stat .big span{display:inline-block}
+.stat p{margin-top:12px;font-weight:600}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--deep);color:#fff;padding:48px 0 56px}
+footer .wrap{display:grid;gap:14px}
+footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:var(--sun);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+footer a:hover{color:#fff}
+footer small{font-size:1rem}
+
+/* ---------- REVEAL ---------- */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+.js .stat.rv.in:nth-child(1){transform:rotate(-1.2deg)}
+.js .stat.rv.in:nth-child(2){transform:rotate(1deg)}
+.js .stat.rv.in:nth-child(3){transform:rotate(-.6deg)}
+.js .strength.rv.in{transform:rotate(-.8deg)}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.sun{animation:drift 7s ease-in-out infinite}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero .wrap>div>*{animation:pop .7s both}
+.hero .wrap>div>*:nth-child(2){animation-delay:.1s}
+.hero .wrap>div>*:nth-child(3){animation-delay:.2s}
+.hero .wrap>div>*:nth-child(4){animation-delay:.3s}
+.hero .wrap>div>*:nth-child(5){animation-delay:.4s}
+
+/* ---------- VISUAL EFFECTS ---------- */
+/* Đổ bóng và hover */
+.photo img{box-shadow:0 20px 44px rgba(0,0,0,.45)}
+.photo{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.photo:hover{transform:rotate(0) scale(1.03)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%)}
+.btn:hover::after,.btn:focus-visible::after{transform:translateX(120%);transition:transform .8s ease}
+.skill-grid dl{box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.skill-grid dl:hover{box-shadow:0 16px 34px rgba(0,0,0,.45),0 0 0 3px rgba(240,217,168,.35)}
+.strength{box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.lang-item{transition:transform .3s,box-shadow .3s;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.lang-item:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.4),0 0 0 3px rgba(240,217,168,.3)}
+.stat{box-shadow:0 14px 30px rgba(20,33,61,.28);transition:transform .3s,box-shadow .3s}
+.stat:hover{box-shadow:0 24px 44px rgba(20,33,61,.38)}
+.when{transition:background .3s,transform .3s}
+.tl>li:hover .when{background:var(--orange);transform:translateX(4px)}
+.tech{transition:border-color .3s,background .3s}
+.card:hover .tech{border-left-color:var(--orange);background:#fff7ea}
+
+/* Thanh tiến độ cuộn trang */
+.progress{display:none;position:fixed;top:0;left:0;right:0;height:5px;z-index:60;background:rgba(20,33,61,.12)}
+.progress i{display:block;height:100%;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:left}
+.js .progress{display:block}
+
+/* Thanh so sánh trước / sau (trực quan hóa con số hiệu năng) */
+.bars{margin-top:16px}
+.bar{margin-top:10px}
+.bar span{display:block;font-weight:700;font-size:1rem}
+.bar i{display:block;height:12px;margin-top:4px;border-radius:6px;width:var(--w);min-width:8px;background:#fff;transform-origin:left}
+.bar.after i{background:var(--sun)}
+.bars small{display:block;margin-top:8px;font-size:1rem;opacity:.9}
+.js .bar i{transform:scaleX(0);transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.js .stat.in .bar i{transform:scaleX(1)}
+.js .stat.in .bar.after i{transition-delay:.9s}
+
+/* Dải chấm người dùng (trang trí cho "数百万人") */
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.dots span{width:14px;height:14px;border-radius:50%;background:rgba(255,255,255,.9)}
+.js .dots span{opacity:0;transform:scale(.2);transition:opacity .4s,transform .4s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--i)*60ms)}
+.js .stat.in .dots span{opacity:1;transform:none}
+
+/* Số nhảy khi cuộn tới */
+.cnt{display:inline-block;font-variant-numeric:tabular-nums}
+
+/* Đường kẻ tiêu đề và đường mốc thời gian được vẽ dần */
+.js .sec-title::after{transform:skewX(-30deg) scaleX(0);transform-origin:left;transition:transform 1s .25s cubic-bezier(.2,.8,.2,1)}
+.js .sec-title.in::after{transform:skewX(-30deg) scaleX(1)}
+.js .tl::before{transform:scaleY(0);transition:transform 1.4s ease}
+.js .tl.in::before{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+
+/* ---------- TABLET ---------- */
+@media (min-width:700px){
+  .wrap{padding:0 40px}
+  .hero{padding:56px 0 110px}
+  .sun{width:240px;height:240px;right:6%;top:40px}
+  .stat-list{grid-template-columns:repeat(2,1fr);gap:28px}
+  .stat:nth-child(3){grid-column:1/-1;max-width:70%;margin:0 0 0 auto}
+  .stat:nth-child(2){margin-left:0}
+  .skill-grid{grid-template-columns:repeat(2,1fr)}
+  .lang-list{grid-template-columns:1fr 1fr;align-items:start}
+  .lang-item:nth-child(2){margin-top:32px}
+  .card{padding:60px 36px 32px}
+  .tl{padding-left:34px}
+  .tl>li::before{left:-49px}
+}
+
+/* ---------- DESKTOP ---------- */
+@media (min-width:1100px){
+  body{font-size:17px}
+  section{padding:110px 0}
+  .hero{padding:72px 0 150px}
+  .hero .wrap{grid-template-columns:1.25fr .75fr;align-items:center;gap:24px}
+  .photo{width:100%;max-width:400px;margin:0 0 0 auto;transform:rotate(4deg)}
+  .name{font-size:clamp(3.4rem,5.6vw,5.4rem);text-shadow:0 4px 0 rgba(0,0,0,.25)}
+  .skill-grid{grid-template-columns:repeat(4,1fr)}
+  .skill-grid dl:nth-child(even){margin-top:26px}
+  .two{grid-template-columns:1fr 1fr;column-gap:56px}
+  .strength{margin-top:0;align-self:start}
+  .stat-list{grid-template-columns:1.2fr 1fr 1fr;align-items:start}
+  .stat:nth-child(1){transform:rotate(-2deg) translateY(10px)}
+  .stat:nth-child(2){transform:rotate(1.5deg) translateY(-14px)}
+  .stat:nth-child(3){grid-column:auto;max-width:none;margin:30px 0 0;transform:rotate(-1deg)}
+  .js .stat.rv.in:nth-child(1){transform:rotate(-2deg) translateY(10px)}
+  .js .stat.rv.in:nth-child(2){transform:rotate(1.5deg) translateY(-14px)}
+  .js .stat.rv.in:nth-child(3){transform:rotate(-1deg)}
+  .proj-list{gap:70px}
+  .card{display:grid;grid-template-columns:5fr 7fr;column-gap:48px;max-width:980px}
+  .card .head{grid-column:1;align-self:start}
+  .card .body{grid-column:2;margin-top:0}
+  .card:nth-child(even){margin-left:auto;transform:rotate(.4deg)}
+  .card:nth-child(odd){transform:rotate(-.4deg)}
+  .card:hover{transform:translate(-3px,-3px) rotate(0)}
+  .num{font-size:7rem;top:-52px;left:22px}
+  .tl{max-width:860px}
+}
+
+/* ---------- Chuyển ngôn ngữ (chỉ có trong bản Next.js) ---------- */
+html[lang="en"]{--font:"Segoe UI","Helvetica Neue",Arial,"Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+.switch{position:absolute;top:14px;right:14px;z-index:5;display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border:2px solid var(--sun);border-radius:999px;background:var(--ink);color:#fff;font-weight:800;text-decoration:none;transition:transform .2s,background .2s}
+.switch:hover,.switch:focus-visible{background:var(--orange);transform:translateY(-2px)}
+.hero{padding-top:84px}
+@media (min-width:700px){.hero{padding-top:100px}}
+@media (min-width:1100px){.hero{padding-top:110px}}
